@@ -10,8 +10,8 @@ Web API quản lý Giảng viên – Lớp học – Sinh viên bằng .NET 9, E
 ## Cách chạy
 
 ```powershell
-dotnet restore
 cd Gam106School
+dotnet restore
 
 # Mật khẩu MySQL chỉ lưu trong user-secrets, không sửa appsettings.json
 dotnet user-secrets set "ConnectionStrings:Default" "Server=localhost;Port=3306;Database=gam106_school;User ID=root;Password=<mat-khau>;AllowPublicKeyRetrieval=True;"

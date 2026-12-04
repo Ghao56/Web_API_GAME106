@@ -9,7 +9,7 @@ public sealed record UpdateStudentRequest
     [StringLength(100, ErrorMessage = "Họ tên tối đa 100 ký tự.")]
     public string FullName { get; init; } = string.Empty;
 
-    [NotInFutureDate(ErrorMessage = "Ngày sinh không được ở tương lai.")]
+    [NotInFutureDate(ErrorMessage = "Ngày sinh không hợp lệ hoặc ở tương lai.")]
     public DateOnly DateOfBirth { get; init; }
 
     [Required(ErrorMessage = "Email là bắt buộc.")]

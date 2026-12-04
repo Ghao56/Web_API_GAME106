@@ -1,10 +1,12 @@
 using Gam106School.Dtos.Account;
 using Gam106School.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Gam106School.Controllers;
 
 [ApiController]
+[Authorize]
 [Route("api/me")]
 public sealed class MeController(IAccountService accountService) : ControllerBase
 {

@@ -1,7 +1,6 @@
 using System.Security.Claims;
 using System.Text;
 using Gam106School.Auth;
-using Gam106School.Common;
 using Gam106School.Data;
 using Gam106School.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
